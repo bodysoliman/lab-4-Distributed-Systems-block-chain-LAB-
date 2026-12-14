@@ -1,0 +1,2 @@
+GOPATH = C:\gopath
+GOROOT = C:\Program Files\Go
